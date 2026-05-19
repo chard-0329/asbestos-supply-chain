@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Asbestos in the Philippines — Supply Chain & Lifecycle</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --ink: #0f0e0d;
+    --paper: #f4f0e8;
+    --paper2: #ece7dc;
+    --paper3: #e0d9cc;
+    --red: #c0392b;
+    --red-dark: #8b1a12;
+    --red-light: #e8c5c0;
+    --amber: #b8620a;
+    --amber-light: #f5ddb8;
+    --teal: #1a5f5a;
+    --teal-light: #c0dedd;
+    --blue: #1a3a6b;
+    --blue-light: #c5d4ec;
+    --olive: #4a5030;
+    --olive-light: #d8dcca;
+    --slate: #2d3540;
+    --slate-light: #cdd3db;
+    --gold: #c8960a;
+    --rule: rgba(15,14,13,0.15);
+    --rule-heavy: rgba(15,14,13,0.35);
+  }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 13px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    padding: 0;
+  }
+
+  .page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 36px 60px;
+  }
+
+  /* ── MASTHEAD ── */
+  .masthead {
+    border-top: 4px solid var(--ink);
+    border-bottom: 1px solid var(--rule-heavy);
+    padding: 20px 0 16px;
+    margin-bottom: 6px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: end;
+    gap: 20px;
+  }
+  .masthead-left {}
+  .eyebrow {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 9.5px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--red);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .eyebrow::after { content: ''; flex: 1; height: 1px; background: var(--red); opacity: 0.4; }
+  .main-headline {
+    font-family: 'Oswald', sans-serif;
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 0.95;
+    letter-spacing: -0.5px;
+    text-transform: uppercase;
+    color: var(--ink);
+  }
+  .main-headline em {
+    font-style: normal;
+    color: var(--red);
+  }
+  .sub-headline {
+    font-family: 'Source Serif 4', serif;
+    font-size: 13.5px;
+    font-weight: 300;
+    font-style: italic;
+    color: #555;
+    margin-top: 8px;
+    line-height: 1.5;
+    max-width: 560px;
+  }
+  .masthead-right {
+    text-align: right;
+  }
+  .danger-badge {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 88px;
+    height: 88px;
+    border: 3px solid var(--red);
+    border-radius: 50%;
+    color: var(--red);
+  }
+  .danger-badge .sym { font-size: 32px; line-height: 1; }
+  .danger-badge .label {
+    font-family: 'Oswald', sans-serif;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-top: 2px;
+  }
+
+  /* ── INTRO BAND ── */
+  .intro-band {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 14px 20px;
+    margin-bottom: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+  }
+  .intro-stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border-right: 1px solid rgba(244,240,232,0.15);
+    padding-right: 20px;
+  }
+  .intro-stat:last-child { border-right: none; }
+  .intro-stat .num {
+    font-family: 'Oswald', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: #e8c87c;
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+  .intro-stat .lbl {
+    font-size: 10.5px;
+    color: rgba(244,240,232,0.7);
+    font-style: italic;
+    line-height: 1.4;
+  }
+
+  /* ── SECTION LABEL ── */
+  .section-label {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: #888;
+    border-left: 3px solid currentColor;
+    padding-left: 8px;
+    margin-bottom: 10px;
+  }
+
+  /* ── DANGER CALLOUT ── */
+  .danger-callout {
+    background: var(--red-dark);
+    color: #fff;
+    padding: 12px 18px;
+    border-radius: 2px;
+    margin-bottom: 20px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .danger-callout .icon { font-size: 22px; flex-shrink: 0; margin-top: 1px; }
+  .danger-callout .title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: #ffd0c8;
+    margin-bottom: 3px;
+  }
+  .danger-callout .body { font-size: 11.5px; line-height: 1.55; color: rgba(255,255,255,0.85); }
+
+  /* ── SUPPLY CHAIN FLOW ── */
+  .flow-section {
+    margin-bottom: 24px;
+  }
+  .flow-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 6px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .flow-title .badge {
+    font-size: 11px;
+    background: var(--ink);
+    color: var(--paper);
+    padding: 1px 8px;
+    border-radius: 2px;
+    font-weight: 500;
+    letter-spacing: 1px;
+  }
+
+  .chain-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0;
+    position: relative;
+    margin-bottom: 4px;
+  }
+
+  .chain-node {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .chain-connector {
+    display: flex;
+    align-items: flex-start;
+    padding-top: 28px;
+    justify-content: center;
+    color: #aaa;
+    font-size: 20px;
+    flex-shrink: 0;
+    width: 24px;
+  }
+
+  .node-header {
+    padding: 10px 12px 8px;
+    border-radius: 2px 2px 0 0;
+  }
+  .node-number {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    opacity: 0.7;
+    margin-bottom: 2px;
+  }
+  .node-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 13.5px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    line-height: 1.2;
+  }
+  .node-body {
+    background: #fff;
+    border: 1px solid var(--rule-heavy);
+    border-top: none;
+    padding: 10px 12px;
+    flex: 1;
+    font-size: 10.5px;
+    line-height: 1.55;
+    color: #333;
+  }
+  .node-body ul {
+    padding-left: 12px;
+    margin-bottom: 8px;
+  }
+  .node-body li { margin-bottom: 2px; }
+  .node-body .actors-head {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 8.5px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    font-weight: 500;
+    color: #888;
+    margin: 8px 0 5px;
+    padding-top: 7px;
+    border-top: 1px solid var(--rule);
+  }
+  .actor-pill {
+    display: inline-flex;
+    align-items: center;
+    font-size: 9.5px;
+    padding: 2px 7px;
+    border-radius: 20px;
+    margin: 2px 2px 0 0;
+    font-weight: 500;
+    letter-spacing: 0.2px;
+  }
+
+  /* Node color themes */
+  .n-import .node-header { background: var(--blue); color: #fff; }
+  .n-import .actor-pill { background: var(--blue-light); color: var(--blue); }
+  .n-manuf .node-header { background: var(--teal); color: #fff; }
+  .n-manuf .actor-pill { background: var(--teal-light); color: var(--teal); }
+  .n-distrib .node-header { background: var(--amber); color: #fff; }
+  .n-distrib .actor-pill { background: var(--amber-light); color: var(--amber); }
+  .n-enduser .node-header { background: var(--olive); color: #fff; }
+  .n-enduser .actor-pill { background: var(--olive-light); color: var(--olive); }
+
+  /* ── EXPOSURE BOX ── */
+  .exposure-bar {
+    background: var(--amber-light);
+    border: 1px solid var(--amber);
+    border-left: 4px solid var(--amber);
+    padding: 10px 14px;
+    margin-bottom: 20px;
+    font-size: 11px;
+    line-height: 1.55;
+    color: #3d2800;
+    border-radius: 0 2px 2px 0;
+  }
+  .exposure-bar strong {
+    font-family: 'Oswald', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    display: block;
+    margin-bottom: 3px;
+    color: var(--amber);
+  }
+
+  /* ── TWO COLUMN LAYOUT ── */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+  }
+  .three-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 20px;
+  }
+
+  /* ── DANGER TYPES ── */
+  .danger-card {
+    background: var(--paper2);
+    border: 1px solid var(--rule-heavy);
+    border-radius: 2px;
+    overflow: hidden;
+  }
+  .danger-card-header {
+    padding: 8px 12px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+  }
+  .danger-card-body {
+    padding: 10px 12px;
+    font-size: 10.5px;
+    line-height: 1.6;
+    color: #333;
+  }
+  .danger-card-body ul { padding-left: 12px; }
+  .danger-card-body li { margin-bottom: 3px; }
+
+  .dc-red .danger-card-header { background: var(--red); color: #fff; }
+  .dc-amber .danger-card-header { background: var(--amber); color: #fff; }
+  .dc-slate .danger-card-header { background: var(--slate); color: #fff; }
+
+  /* ── EOL SECTION ── */
+  .eol-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+  .eol-card {
+    border-radius: 2px;
+    overflow: hidden;
+    border: 1px solid var(--rule-heavy);
+  }
+  .eol-header {
+    padding: 9px 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .eol-step {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    opacity: 0.8;
+  }
+  .eol-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 12.5px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    line-height: 1.2;
+  }
+  .eol-body {
+    background: #fff;
+    padding: 10px 12px;
+    font-size: 10.5px;
+    line-height: 1.6;
+    color: #333;
+  }
+  .eol-body ul { padding-left: 12px; }
+  .eol-body li { margin-bottom: 3px; }
+  .eol-body .risk-note {
+    margin-top: 8px;
+    padding: 6px 8px;
+    border-radius: 2px;
+    font-size: 10px;
+    font-style: italic;
+    line-height: 1.5;
+  }
+
+  .eol-a .eol-header { background: #444; color: #fff; }
+  .eol-a .risk-note { background: rgba(68,68,68,0.08); color: #444; }
+  .eol-b .eol-header { background: var(--amber); color: #fff; }
+  .eol-b .risk-note { background: var(--amber-light); color: #5a3000; }
+  .eol-c .eol-header { background: var(--blue); color: #fff; }
+  .eol-c .risk-note { background: var(--blue-light); color: var(--blue); }
+
+  /* ── LIABILITY FOOTER ── */
+  .liability-block {
+    background: #1a1208;
+    color: #e8e0cc;
+    padding: 18px 24px;
+    border-radius: 2px;
+    margin-bottom: 20px;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 20px;
+    align-items: center;
+  }
+  .liability-icon { font-size: 36px; opacity: 0.8; }
+  .liability-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #e8c87c;
+    margin-bottom: 5px;
+  }
+  .liability-text {
+    font-size: 11.5px;
+    line-height: 1.6;
+    color: rgba(232,224,204,0.82);
+  }
+
+  /* ── IMPORT DATA PANEL ── */
+  .import-panel {
+    background: var(--paper2);
+    border: 1px solid var(--rule-heavy);
+    border-radius: 2px;
+    padding: 14px 16px;
+  }
+  .import-panel-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--rule-heavy);
+    color: var(--blue);
+  }
+  .country-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .country-name {
+    font-size: 10.5px;
+    font-weight: 600;
+    min-width: 90px;
+    color: #222;
+  }
+  .country-bar-wrap { flex: 1; background: var(--paper3); height: 8px; border-radius: 2px; overflow: hidden; }
+  .country-bar { height: 100%; background: var(--blue); border-radius: 2px; }
+  .country-pct {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 9.5px;
+    min-width: 32px;
+    text-align: right;
+    color: #555;
+  }
+
+  /* ── FIBER TYPE BOX ── */
+  .fiber-box {
+    background: var(--red-dark);
+    color: #fff;
+    border-radius: 2px;
+    padding: 14px 16px;
+  }
+  .fiber-box-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: #ffd0c8;
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+  }
+  .fiber-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 8px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+  .fiber-row:last-child { border-bottom: none; margin-bottom: 0; }
+  .fiber-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-top: 3px;
+  }
+  .fiber-label {
+    font-family: 'Oswald', sans-serif;
+    font-size: 11.5px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    margin-bottom: 1px;
+  }
+  .fiber-desc { font-size: 10px; line-height: 1.5; color: rgba(255,255,255,0.75); }
+  .fiber-status {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 8.5px;
+    padding: 1px 5px;
+    border-radius: 2px;
+    margin-left: 4px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+  }
+  .status-banned { background: rgba(255,80,60,0.3); color: #ffb0a8; }
+  .status-active { background: rgba(100,200,100,0.25); color: #90e890; }
+
+  /* ── PRODUCTS TABLE ── */
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+  .product-item {
+    background: var(--paper2);
+    border: 1px solid var(--rule);
+    border-radius: 2px;
+    padding: 8px 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .product-icon { font-size: 16px; flex-shrink: 0; }
+  .product-text {
+    font-size: 10.5px;
+    line-height: 1.4;
+    color: #333;
+    font-weight: 500;
+  }
+  .product-sector {
+    font-size: 9px;
+    color: #888;
+    font-style: italic;
+    display: block;
+  }
+
+  /* ── DIVIDER ── */
+  .divider {
+    border: none;
+    border-top: 1px solid var(--rule-heavy);
+    margin: 20px 0;
+  }
+  .section-break {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 22px 0 16px;
+  }
+  .section-break-line { flex: 1; height: 1px; background: var(--rule-heavy); }
+  .section-break-label {
+    font-family: 'Oswald', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+  }
+
+  /* ── QUOTE BOX ── */
+  .pull-quote {
+    border-left: 4px solid var(--red);
+    padding: 10px 16px;
+    background: var(--paper2);
+    margin-bottom: 16px;
+    font-style: italic;
+    font-size: 12px;
+    line-height: 1.65;
+    color: #333;
+  }
+  .pull-quote cite {
+    display: block;
+    margin-top: 6px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 9.5px;
+    font-style: normal;
+    letter-spacing: 0.5px;
+    color: #777;
+  }
+
+  /* ── TRANSPORT NOTE ── */
+  .transport-strip {
+    background: var(--paper3);
+    border: 1px solid var(--rule-heavy);
+    border-left: 4px solid var(--amber);
+    padding: 10px 14px;
+    margin: 12px 0 16px;
+    font-size: 11px;
+    line-height: 1.55;
+    color: #333;
+    border-radius: 0 2px 2px 0;
+  }
+  .transport-strip strong {
+    font-family: 'Oswald', sans-serif;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--amber);
+  }
+
+  /* ── FOOTNOTE ── */
+  .footnote {
+    font-size: 9.5px;
+    color: #888;
+    font-style: italic;
+    margin-top: 24px;
+    padding-top: 12px;
+    border-top: 1px solid var(--rule);
+    line-height: 1.6;
+  }
+
+  /* ── CHAIN ARROWS BETWEEN NODES ── */
+  .chain-wrapper {
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+  }
+  .chain-arrow-col {
+    display: flex;
+    align-items: flex-start;
+    padding-top: 22px;
+    flex-shrink: 0;
+    width: 28px;
+    justify-content: center;
+    color: #999;
+  }
+  .chain-arrow-col svg { width: 22px; }
+
+  /* ── PHASE CONNECTOR ── */
+  .phase-connector {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    margin: 8px 0 14px;
+    color: #aaa;
+    font-size: 10px;
+    font-family: 'IBM Plex Mono', monospace;
+    letter-spacing: 1px;
+  }
+  .phase-connector::before,
+  .phase-connector::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--rule-heavy);
+  }
+
+  /* chain node widths in chain-wrapper approach */
+  .chain-node-wrap { flex: 1; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- MASTHEAD -->
+  <div class="masthead">
+    <div class="masthead-left">
+      <div class="eyebrow">Supply Chain Analysis &nbsp;·&nbsp; Philippines &nbsp;·&nbsp; Research Infographic</div>
+      <div class="main-headline">
+        Asbestos<br>
+        in the <em>Philippines</em>
+      </div>
+      <div class="sub-headline">
+        A documented map of the full lifecycle — from importation and manufacture through distribution, end-use, abatement, and long-term environmental liability.
+      </div>
+    </div>
+    <div class="masthead-right">
+      <div class="danger-badge">
+        <div class="sym">☣</div>
+        <div class="label">Hazardous</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- KEY FACTS BAND -->
+  <div class="intro-band">
+    <div class="intro-stat">
+      <div class="num">100%</div>
+      <div class="lbl">Import-driven supply — no economically viable domestic mining</div>
+    </div>
+    <div class="intro-stat">
+      <div class="num">6</div>
+      <div class="lbl">Lifecycle stages from port entry to permanent entombment</div>
+    </div>
+    <div class="intro-stat">
+      <div class="num">5+</div>
+      <div class="lbl">Sectors actively using asbestos-containing materials (ACMs)</div>
+    </div>
+  </div>
+
+  <!-- DANGER CALLOUT -->
+  <div class="danger-callout">
+    <div class="icon">⚠</div>
+    <div>
+      <div class="title">Hazardous Transportation — Cross-Cutting at Every Stage</div>
+      <div class="body">Movement of raw asbestos, ACMs, and waste can occur between any stage and any location. Exposure risks arise during loading, unloading, transit, temporary storage, accidents, and illegal dumping. Fiber liberation can occur at every transition point across the entire chain.</div>
+    </div>
+  </div>
+
+  <!-- SECTION: FIBER TYPES & IMPORT ORIGINS -->
+  <div class="section-break">
+    <div class="section-break-line"></div>
+    <div class="section-break-label">Stage 1 — Importation &amp; Raw Material</div>
+    <div class="section-break-line"></div>
+  </div>
+
+  <div class="two-col" style="margin-bottom:16px">
+    <!-- Fiber Types -->
+    <div class="fiber-box">
+      <div class="fiber-box-title">Asbestos Types — Philippines Status</div>
+      <div class="fiber-row">
+        <div class="fiber-dot" style="background:#e8e8e8"></div>
+        <div>
+          <div class="fiber-label">Chrysotile <span class="fiber-status status-active">ACTIVE</span></div>
+          <div class="fiber-desc">White asbestos. The only type currently imported. Used in cement products, roofing, friction materials. Sourced from Russia, China, Kazakhstan.</div>
+        </div>
+      </div>
+      <div class="fiber-row">
+        <div class="fiber-dot" style="background:#c0843a"></div>
+        <div>
+          <div class="fiber-label">Amosite (Brown) <span class="fiber-status status-banned">PROHIBITED</span></div>
+          <div class="fiber-desc">Amphibole-type. Banned in the Philippines. Considered more carcinogenic than chrysotile.</div>
+        </div>
+      </div>
+      <div class="fiber-row">
+        <div class="fiber-dot" style="background:#5588cc"></div>
+        <div>
+          <div class="fiber-label">Crocidolite (Blue) <span class="fiber-status status-banned">PROHIBITED</span></div>
+          <div class="fiber-desc">Amphibole-type. Banned in the Philippines. Most hazardous asbestos variant; thinnest fibers penetrate deepest.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Import Origins -->
+    <div class="import-panel">
+      <div class="import-panel-title">Known Import Origins — Chrysotile Asbestos</div>
+      <div class="country-row">
+        <div class="country-name">Russia</div>
+        <div class="country-bar-wrap"><div class="country-bar" style="width:88%"></div></div>
+        <div class="country-pct">Primary</div>
+      </div>
+      <div class="country-row">
+        <div class="country-name">China</div>
+        <div class="country-bar-wrap"><div class="country-bar" style="width:60%"></div></div>
+        <div class="country-pct">Major</div>
+      </div>
+      <div class="country-row">
+        <div class="country-name">Kazakhstan</div>
+        <div class="country-bar-wrap"><div class="country-bar" style="width:40%"></div></div>
+        <div class="country-pct">Significant</div>
+      </div>
+      <div style="margin-top:12px;padding-top:10px;border-top:1px solid var(--rule)">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:8.5px;letter-spacing:1.5px;text-transform:uppercase;color:#888;margin-bottom:6px;">Ports of Entry</div>
+        <div style="display:flex;flex-wrap:wrap;gap:5px;">
+          <span style="background:var(--blue-light);color:var(--blue);font-size:9.5px;font-weight:600;padding:3px 9px;border-radius:2px;">Manila</span>
+          <span style="background:var(--blue-light);color:var(--blue);font-size:9.5px;font-weight:600;padding:3px 9px;border-radius:2px;">Cebu</span>
+          <span style="background:var(--blue-light);color:var(--blue);font-size:9.5px;font-weight:600;padding:3px 9px;border-radius:2px;">Subic</span>
+          <span style="background:var(--blue-light);color:var(--blue);font-size:9.5px;font-weight:600;padding:3px 9px;border-radius:2px;">Davao</span>
+        </div>
+      </div>
+      <div style="margin-top:10px;font-size:10px;color:#666;font-style:italic;line-height:1.5;">
+        At importation stage, companies identify as importers, traders, or distributors. Many hold warehouses for stockpile storage. Companies are registered and hold CCOs with the EMB.
+      </div>
+    </div>
+  </div>
+
+  <!-- SUPPLY CHAIN FLOW — NODES -->
+  <div class="section-break">
+    <div class="section-break-line"></div>
+    <div class="section-break-label">The Full Supply Chain — Stages 1 to 4</div>
+    <div class="section-break-line"></div>
+  </div>
+
+  <!-- Chain nodes in a flex row with arrows -->
+  <div class="chain-wrapper">
+
+    <!-- Node 1: Import -->
+    <div class="chain-node-wrap">
+      <div class="chain-node n-import">
+        <div class="node-header">
+          <div class="node-number">STAGE 01 / IMPORTATION &amp; WAREHOUSING</div>
+          <div class="node-title">Import &amp; Storage</div>
+        </div>
+        <div class="node-body">
+          <ul>
+            <li>Raw chrysotile or finished ACMs from exporting countries</li>
+            <li>Warehousing at ports and inland storage</li>
+            <li>CCO registration with EMB required</li>
+          </ul>
+          <div class="actors-head">Key Actors</div>
+          <span class="actor-pill" style="background:var(--blue-light);color:var(--blue)">Importers</span>
+          <span class="actor-pill" style="background:var(--blue-light);color:var(--blue)">Traders</span>
+          <span class="actor-pill" style="background:var(--blue-light);color:var(--blue)">Customs Brokers</span>
+          <span class="actor-pill" style="background:var(--blue-light);color:var(--blue)">Logistics Firms</span>
+          <span class="actor-pill" style="background:var(--blue-light);color:var(--blue)">Warehouse Operators</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Arrow -->
+    <div class="chain-arrow-col">
+      <svg viewBox="0 0 22 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 8H19M13 2L19 8L13 14" stroke="#bbb" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+
+    <!-- Node 2: Manufacturing -->
+    <div class="chain-node-wrap">
+      <div class="chain-node n-manuf">
+        <div class="node-header">
+          <div class="node-number">STAGE 02 / MANUFACTURING</div>
+          <div class="node-title">Processing &amp; Production</div>
+        </div>
+        <div class="node-body">
+          <ul>
+            <li>Cement-based products, friction materials, industrial seals &amp; insulation</li>
+            <li>Some companies use ACMs not in production but for built environments (roofing, panels)</li>
+            <li>Core industrial stage of the chain</li>
+          </ul>
+          <div class="actors-head">Key Actors</div>
+          <span class="actor-pill" style="background:var(--teal-light);color:var(--teal)">Manufacturers</span>
+          <span class="actor-pill" style="background:var(--teal-light);color:var(--teal)">Processing Plants</span>
+          <span class="actor-pill" style="background:var(--teal-light);color:var(--teal)">Factory Workers</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Arrow -->
+    <div class="chain-arrow-col">
+      <svg viewBox="0 0 22 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 8H19M13 2L19 8L13 14" stroke="#bbb" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+
+    <!-- Node 3: Distribution -->
+    <div class="chain-node-wrap">
+      <div class="chain-node n-distrib">
+        <div class="node-header">
+          <div class="node-number">STAGE 03 / DISTRIBUTION &amp; WHOLESALE</div>
+          <div class="node-title">Geographic Spread</div>
+        </div>
+        <div class="node-body">
+          <ul>
+            <li>Bulk distribution to contractors, hardware suppliers, auto manufacturers</li>
+            <li>Identified as suppliers, distributors, or trading corporations</li>
+            <li>Spreads ACMs geographically across all regions</li>
+          </ul>
+          <div class="actors-head">Key Actors</div>
+          <span class="actor-pill" style="background:var(--amber-light);color:var(--amber)">Wholesalers</span>
+          <span class="actor-pill" style="background:var(--amber-light);color:var(--amber)">Distributors</span>
+          <span class="actor-pill" style="background:var(--amber-light);color:var(--amber)">Trading Corps.</span>
+          <span class="actor-pill" style="background:var(--amber-light);color:var(--amber)">Logistics</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Arrow -->
+    <div class="chain-arrow-col">
+      <svg viewBox="0 0 22 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 8H19M13 2L19 8L13 14" stroke="#bbb" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+
+    <!-- Node 4: End User -->
+    <div class="chain-node-wrap">
+      <div class="chain-node n-enduser">
+        <div class="node-header">
+          <div class="node-number">STAGE 04 / END-USER SECTORS</div>
+          <div class="node-title">Active Use &amp; Exposure</div>
+        </div>
+        <div class="node-body">
+          <ul>
+            <li><strong>Construction</strong> — roofing, plumbing, public infrastructure, panel dividers</li>
+            <li><strong>Automotive</strong> — brake pads, clutch servicing, informal mechanics</li>
+            <li><strong>Industrial</strong> — boilers, insulation retrofits, seals</li>
+          </ul>
+          <div class="actors-head">Key Actors</div>
+          <span class="actor-pill" style="background:var(--olive-light);color:var(--olive)">Builders</span>
+          <span class="actor-pill" style="background:var(--olive-light);color:var(--olive)">Mechanics</span>
+          <span class="actor-pill" style="background:var(--olive-light);color:var(--olive)">Industries</span>
+          <span class="actor-pill" style="background:var(--olive-light);color:var(--olive)">Civilians</span>
+          <span class="actor-pill" style="background:var(--olive-light);color:var(--olive)">Gov't Institutions</span>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- end chain-wrapper -->
+
+  <!-- ACM PRODUCTS USED -->
+  <div style="margin-top:16px;margin-bottom:20px;">
+    <div class="section-label">ACM Products in Active Circulation</div>
+    <div class="products-grid">
+      <div class="product-item">
+        <div class="product-icon">🏗</div>
+        <div class="product-text">Cement roofing sheets <span class="product-sector">Construction</span></div>
+      </div>
+      <div class="product-item">
+        <div class="product-icon">🪠</div>
+        <div class="product-text">Pipes &amp; plumbing <span class="product-sector">Construction / Infrastructure</span></div>
+      </div>
+      <div class="product-item">
+        <div class="product-icon">🧱</div>
+        <div class="product-text">Ceiling &amp; panel tiles <span class="product-sector">Construction / Offices</span></div>
+      </div>
+      <div class="product-item">
+        <div class="product-icon">🚗</div>
+        <div class="product-text">Brake pads &amp; linings <span class="product-sector">Automotive Repair</span></div>
+      </div>
+      <div class="product-item">
+        <div class="product-icon">⚙️</div>
+        <div class="product-text">Clutch facings <span class="product-sector">Automotive Repair</span></div>
+      </div>
+      <div class="product-item">
+        <div class="product-icon">🔥</div>
+        <div class="product-text">Boiler insulation <span class="product-sector">Industrial</span></div>
+      </div>
+      <div class="product-item">
+        <div class="product-icon">🔩</div>
+        <div class="product-text">Industrial gaskets &amp; seals <span class="product-sector">Industrial</span></div>
+      </div>
+      <div class="product-item">
+        <div class="product-icon">🏫</div>
+        <div class="product-text">School &amp; hospital ceilings <span class="product-sector">Public Infrastructure</span></div>
+      </div>
+      <div class="product-item">
+        <div class="product-icon">🏭</div>
+        <div class="product-text">Factory wall panels <span class="product-sector">Industrial Built Environments</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PULL QUOTE -->
+  <div class="pull-quote">
+    "Some companies use asbestos not in their production activities per se, but rather for roofing and panel dividers for their built environments. Asbestos and asbestos-containing materials are used not only in roofing materials but also in brake linings."
+    <cite>— Usec. Alan Tanjusay &amp; Representatives, Occupational Safety and Health Center (OSHC)</cite>
+  </div>
+
+  <!-- DANGER / HEALTH RISKS -->
+  <div class="section-break">
+    <div class="section-break-line"></div>
+    <div class="section-break-label">Health &amp; Hazard Profile</div>
+    <div class="section-break-line"></div>
+  </div>
+
+  <div class="three-col">
+    <div class="danger-card dc-red">
+      <div class="danger-card-header">Occupational Exposure</div>
+      <div class="danger-card-body">
+        <ul>
+          <li>Factory workers in cement and friction material production</li>
+          <li>Mechanics handling brake linings and clutch pads</li>
+          <li>Demolition and construction workers cutting or disturbing ACMs</li>
+          <li>Warehouse workers handling raw asbestos stockpiles</li>
+          <li>Abatement contractors during removal operations</li>
+        </ul>
+      </div>
+    </div>
+    <div class="danger-card dc-amber">
+      <div class="danger-card-header">Environmental Exposure</div>
+      <div class="danger-card-body">
+        <ul>
+          <li>Fiber liberation from deteriorating roofing or ceiling materials in schools and homes</li>
+          <li>Dust from informal automotive repair in open settings</li>
+          <li>Illegal dumping of asbestos waste in uncontrolled sites</li>
+          <li>Seepage from improperly managed disposal landfills</li>
+          <li>Contamination of soil and water near TSD facilities</li>
+        </ul>
+      </div>
+    </div>
+    <div class="danger-card dc-slate">
+      <div class="danger-card-header">Known Health Outcomes</div>
+      <div class="danger-card-body">
+        <ul>
+          <li>Mesothelioma (pleural and peritoneal)</li>
+          <li>Lung cancer, asbestosis</li>
+          <li>Pleural plaques and diffuse pleural thickening</li>
+          <li>Laryngeal and ovarian cancers (IARC Group 1)</li>
+          <li>Latency period: 20–50 years from first exposure</li>
+          <li>No safe threshold of exposure has been established</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- TRANSPORT NOTE -->
+  <div class="transport-strip">
+    <strong>⚠ Hazardous Transportation:</strong> Transportation is not a discrete stage — it is an invisible layer that connects every node. Raw asbestos, finished ACMs, waste, and equipment move between importers, manufacturers, distributors, end users, abatement contractors, and disposal sites. Each transition is a potential exposure event. Risks are highest during: loading/unloading operations, road accidents during transit, temporary storage before onward movement, and illegal or unauthorized dumping.
+  </div>
+
+  <!-- EOL SECTION -->
+  <div class="section-break">
+    <div class="section-break-line"></div>
+    <div class="section-break-label">Stage 5 — End-of-Life Management System</div>
+    <div class="section-break-line"></div>
+  </div>
+
+  <div class="exposure-bar">
+    <strong>Exposure Risk Heightened at End-of-Life</strong>
+    Exposure risk is heightened when fibers from friable asbestos materials are liberated or bulk materials are not stored in a tightly controlled environment. The terminal stage of the value chain presents the greatest concentration of overlapping hazards.
+  </div>
+
+  <div class="eol-grid">
+    <div class="eol-card eol-a">
+      <div class="eol-header">
+        <div>
+          <div class="eol-step">EOL PHASE A</div>
+          <div class="eol-title">Removal &amp; Abatement</div>
+        </div>
+      </div>
+      <div class="eol-body">
+        <ul>
+          <li>Dismantling, demolition, repair, or cleanup of ACM-containing structures</li>
+          <li>May not be industrially active but critical in removing installed ACMs from built environment</li>
+          <li>Use of full PPE and fiber containment protocols required</li>
+          <li>Wet methods to minimize airborne fiber release</li>
+        </ul>
+        <div class="risk-note">
+          Key players: demolition contractors, hazardous waste handlers, and certified asbestos-removal service providers.
+        </div>
+      </div>
+    </div>
+
+    <div class="eol-card eol-b">
+      <div class="eol-header">
+        <div>
+          <div class="eol-step">EOL PHASE B</div>
+          <div class="eol-title">Hazardous Waste Transport</div>
+        </div>
+      </div>
+      <div class="eol-body">
+        <ul>
+          <li>Overlaps significantly with removal and abatement contractors</li>
+          <li>Specializes in handling and transportation of hazardous asbestos-containing wastes</li>
+          <li>Requires licensed hazardous waste transporters</li>
+          <li>Sealed containers, wet packaging, negative pressure bags</li>
+        </ul>
+        <div class="risk-note">
+          Risk events: road accidents, unsecured loads, unregistered vehicles, inadequate worker PPE during loading.
+        </div>
+      </div>
+    </div>
+
+    <div class="eol-card eol-c">
+      <div class="eol-header">
+        <div>
+          <div class="eol-step">EOL PHASE C</div>
+          <div class="eol-title">Treatment, Storage &amp; Disposal</div>
+        </div>
+      </div>
+      <div class="eol-body">
+        <ul>
+          <li>Durable containment to prevent future environmental exposure</li>
+          <li>Encapsulation and stabilization treatment methods</li>
+          <li>Securing landfills against human, animal, and water intrusion</li>
+          <li>Long-term monitoring of containment integrity</li>
+        </ul>
+        <div class="risk-note">
+          Disposal sites function as permanent contamination reservoirs; deterioration of containment materials may cause renewed contamination over time.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LIABILITY BLOCK -->
+  <div class="liability-block">
+    <div class="liability-icon">🌏</div>
+    <div>
+      <div class="liability-title">Long-Term Environmental Liability</div>
+      <div class="liability-text">
+        Treatment, storage, and disposal sites effectively function as permanent contamination reservoirs. Over time, the deterioration of containment materials may result in renewed environmental contamination — contaminating soil, water, and air — posing risk to ecosystems, agricultural lands, and future generations who inherit these sites without full awareness of their hazard. This phase represents the irreversible tail-end of the asbestos lifecycle, where the harm of today's use becomes tomorrow's infrastructure problem.
+      </div>
+    </div>
+  </div>
+
+  <!-- REGULATORY NOTE -->
+  <div class="section-break">
+    <div class="section-break-line"></div>
+    <div class="section-break-label">Regulatory &amp; Data Context</div>
+    <div class="section-break-line"></div>
+  </div>
+
+  <div class="two-col">
+    <div>
+      <div class="section-label">Regulatory Framework</div>
+      <div style="font-size:11px;line-height:1.7;color:#333;">
+        <p style="margin-bottom:8px;">Companies in the asbestos supply chain are registered with the <strong>Environmental Management Bureau (EMB)</strong> and must hold Chemical Control Orders (CCOs). The CCO system is a key tool for tracking registered actors in the chain.</p>
+        <p style="margin-bottom:8px;">Amphibole-type asbestos (amosite and crocidolite) are already prohibited in the Philippines. Chrysotile remains legally importable and usable under current regulations.</p>
+        <p>Supply chain analysis is conducted by cross-referencing EMB-registered CCO holders against open-access company information and social media channels to map actor roles and relationships.</p>
+      </div>
+    </div>
+    <div>
+      <div class="section-label">Key Research Findings</div>
+      <div style="font-size:11px;line-height:1.7;color:#333;">
+        <p style="margin-bottom:8px;">Mining asbestos domestically is not economically viable due to limited deposits. Extraction from other minerals (mica, feldspar) is impractical and expensive — making the supply chain entirely import-dependent.</p>
+        <p style="margin-bottom:8px;">The end-of-life sector activities — removal, transport, and TSD — frequently <strong>overlap among companies</strong>, meaning a single firm may operate across multiple phases without clear regulatory demarcation.</p>
+        <p>Understanding the flow of asbestos stockpiles is key to understanding <em>exposure pathways</em> and designing effective campaign interventions for workers, communities, and policymakers.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTNOTE -->
+  <div class="footnote">
+    Sources: National Asbestos Profile, 2013; Quizon et al., 2014; EMB CCO registry data; interviews with Usec. Alan Tanjusay and OSHC representatives. This infographic is produced for research and public health advocacy purposes. All supply chain data is derived from open-access or publicly registered sources.
+  </div>
+
+</div>
+</body>
+</html>
